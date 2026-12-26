@@ -15,6 +15,6 @@ I'm a Laravel developer with 10+ years of experience, and CTO at RankAlgos.
 
 **Stack:** Laravel, PHP, MySQL, Redis, Livewire, Filament, Tailwind CSS
 
-My commercial work is private. I'm happy to discuss my approach in an interview.
+Most of my work code is private. You can see more of my projects at [dimahali.github.io](https://dimahali.github.io).
 
 [LinkedIn](https://www.linkedin.com/in/dimahali)
