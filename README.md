@@ -9,7 +9,7 @@ I'm a Laravel developer with 10+ years of experience, and CTO at RankAlgos.
 - AI features with human review
 
 **Selected work**
-- [Hunt Remotely](https://huntremotely.com): remote jobs platform
+- [Hunt Remotely](https://huntremotely.com): free tools for remote workers
 - [Eggaboo](https://eggaboo.com): daily puzzle game
 - [Volume Shader BM](https://volumeshaderbm.com): browser-based GPU performance test
 
